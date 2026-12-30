@@ -1,0 +1,324 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solara | Mediterranean Restaurant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">SOLARA.</a>
+
+            <button class="hamburger" id="hamburger"
+                    aria-label="Open menu"
+                    aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="mobile-reservation">
+                    <a href="#reservation">Book a Table</a>
+                </li>
+            </ul>
+
+            <a href="#reservation" class="btn-reservation">
+                Book a Table
+            </a>
+
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+
+            <span>MEDITERRANEAN CUISINE</span>
+
+            <h1>The Art of Taste.<br>The Joy of the Moment.</h1>
+
+            <p>
+                Discover a culinary experience inspired
+                by the flavors of the Mediterranean.
+            </p>
+
+            <a href="#menu" class="btn-menu">
+                Explore Our Menu
+            </a>
+
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+
+        <div class="about-image">
+            <img src="images/chef.jpg"
+                 alt="Chef preparing Mediterranean cuisine">
+        </div>
+
+        <div class="about-content">
+
+            <span class="section-label">OUR STORY</span>
+
+            <h2>More Than a Restaurant.</h2>
+
+            <p>
+                At Solara, every dish tells a story inspired
+                by the traditions and flavors of the Mediterranean.
+            </p>
+
+            <p>
+                We combine fresh ingredients, passion, and
+                attention to detail to turn every visit
+                into a memorable experience.
+            </p>
+
+            <a href="#menu" class="btn-dark">
+                Discover Our Menu
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
+
+        <span class="section-label">AUTHENTIC FLAVORS</span>
+        <h2>Our Menu</h2>
+
+        <div class="menu-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="aperitive">
+                Starters
+            </button>
+
+            <button class="filter-btn" data-filter="principale">
+                Main Courses
+            </button>
+
+            <button class="filter-btn" data-filter="deserturi">
+                Desserts
+            </button>
+
+        </div>
+
+        <div class="menu-grid">
+
+            <article class="menu-card" data-category="aperitive">
+                <img src="images/burrata.jpg" alt="Burrata">
+
+                <div class="menu-info">
+                    <h3>Burrata</h3>
+
+                    <p>
+                        Cherry tomatoes, fresh basil
+                        and extra virgin olive oil.
+                    </p>
+
+                    <span class="price">45 RON</span>
+                </div>
+            </article>
+
+            <article class="menu-card" data-category="principale">
+                <img src="images/pasta.jpg" alt="Truffle tagliatelle">
+
+                <div class="menu-info">
+                    <h3>Truffle Tagliatelle</h3>
+
+                    <p>
+                        Fresh handmade pasta, Parmesan
+                        and creamy truffle sauce.
+                    </p>
+
+                    <span class="price">68 RON</span>
+                </div>
+            </article>
+
+            <article class="menu-card" data-category="deserturi">
+                <img src="images/tiramisu.jpg" alt="Tiramisu">
+
+                <div class="menu-info">
+                    <h3>Tiramisu</h3>
+
+                    <p>
+                        Mascarpone, rich espresso and
+                        a delicate dusting of cocoa.
+                    </p>
+
+                    <span class="price">32 RON</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery" id="gallery">
+
+        <span class="section-label">THE SOLARA EXPERIENCE</span>
+
+        <h2>Moments to Savor.</h2>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-item gallery-large">
+                <img src="images/gallery1.jpg"
+                     alt="Restaurant interior">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery2.jpg"
+                     alt="Mediterranean cuisine">
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/gallery3.jpg"
+                     alt="Elegant table setting">
+            </div>
+
+            <div class="gallery-item gallery-wide">
+                <img src="images/gallery4.jpg"
+                     alt="Restaurant terrace">
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Reservations -->
+    <section class="reservation" id="reservation">
+
+        <span class="section-label">RESERVATIONS</span>
+
+        <h2>Your Table Awaits.</h2>
+
+        <p>
+            Choose the perfect moment for
+            your Solara dining experience.
+        </p>
+
+        <form id="reservation-form">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name"
+                       placeholder="Your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone"
+                       placeholder="Your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+            </div>
+
+            <div class="form-group">
+                <label for="time">Time</label>
+                <input type="time" id="time"
+                       min="12:00" max="22:00" required>
+            </div>
+
+            <div class="form-group full-width">
+
+                <label for="guests">Number of Guests</label>
+
+                <select id="guests" required>
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="7">7 Guests</option>
+                    <option value="8">8 Guests</option>
+                </select>
+
+            </div>
+
+            <button type="submit" class="reservation-submit">
+                Book a Table
+            </button>
+
+            <p id="form-message" role="status"></p>
+
+        </form>
+
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+
+        <div class="footer-container">
+
+            <div class="footer-column">
+
+                <a href="#home" class="footer-logo">
+                    SOLARA.
+                </a>
+
+                <p>The Art of Taste. The Joy of the Moment.</p>
+                <p>An unforgettable Mediterranean experience.</p>
+
+            </div>
+
+            <div class="footer-column">
+                <h3>Contact</h3>
+                <p>Iasi, Romania</p>
+                <p>contact@solara.example</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Opening Hours</h3>
+                <p>Monday - Thursday: 12 PM - 10 PM</p>
+                <p>Friday - Sunday: 12 PM - 11 PM</p>
+            </div>
+
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#menu">Menu</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#reservation">Reservations</a>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 Solara Restaurant.
+                Portfolio Concept Project.
+            </p>
+
+            <a href="#home">Back to Top ↑</a>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
